@@ -1,0 +1,36 @@
+export const memories = [
+  {
+    id: 1,
+    title: 'Random hugs',
+    note: 'You showered the family with love — and I felt it in every hug.',
+    image: '/images/hero.png',
+    video: '/videos/memories-1.mp4',
+    audio: '/audio/memory-1.mp3',
+    color: '#FFB6C1',
+    position: [-2, 0, 0],
+  },
+  {
+    id: 2,
+    title: 'My Independent Mom',
+    note: 'You showed me that strength and grace can live in the same heart.',
+    image: '/images/young_mum.jpeg',
+    color: '#D6C9F4',
+    position: [0, 0.5, -1],
+  },
+  {
+    id: 3,
+    title: 'Boss Lady',
+    note: 'You built a career and a family — and made it look effortless.',
+    image: '/images/boss_mum.jpeg',
+    color: '#E8C77A',
+    position: [2, 0, 0],
+  },
+  {
+    id: 4,
+    title: 'Old yet Gold',
+    note: 'Your love only deepened with time — a constant in an ever-changing world.',
+    image: '/images/old_mum.jpeg',
+    color: '#FFD6E0',
+    position: [-1.5, -0.5, 1.5],
+  },
+];
