@@ -27,9 +27,9 @@ export const memories = [
   },
   {
     id: 4,
-    title: 'Old yet Gold',
-    note: 'Your love only deepened with time — a constant in an ever-changing world.',
-    image: '/images/old_mum.jpeg',
+    title: 'Our World',
+    note: 'You make our family complete with your love and care.',
+    image: '/images/family.jpeg',
     color: '#FFD6E0',
     position: [-1.5, -0.5, 1.5],
   },

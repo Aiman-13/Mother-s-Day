@@ -45,6 +45,14 @@ export default function FlowerModal({ memory, onClose }) {
               {memory.title}
             </h3>
             <p className="font-vibes text-lg sm:text-xl mb-4 leading-relaxed">{memory.note}</p>
+            {memory.audio && (
+              <audio
+                className="w-full mb-2"
+                src={memory.audio}
+                controls
+                preload="none"
+              />
+            )}
             <button
               onClick={onClose}
               className="mt-4 w-full py-2 rounded-full bg-rose/70 text-white font-medium hover:bg-rose transition"
